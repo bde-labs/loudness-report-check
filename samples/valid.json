@@ -1,0 +1,4 @@
+{"items": [
+  {"id": "voice-r128", "wav": "tone_stereo_m23.wav.z64", "channels": ["L", "R"], "profile": "r128", "stated_integrated_lufs": -23.0, "stated_true_peak_dbtp": -23.0, "stated_sample_peak_dbfs": -23.0},
+  {"id": "music-minus14", "wav": "mono_m14.wav.z64", "channels": ["C"], "profile": {"target_lufs": -14.0, "tolerance_lu": 1.0, "max_true_peak_dbtp": -1.0}, "stated_integrated_lufs": -14.0}
+]}
