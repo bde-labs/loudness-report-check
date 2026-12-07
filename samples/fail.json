@@ -1,0 +1,5 @@
+{"items": [
+  {"id": "claim-off", "wav": "tone_stereo_m23.wav.z64", "channels": ["L", "R"], "profile": "r128", "stated_integrated_lufs": -22.0},
+  {"id": "loud-for-r128", "wav": "mono_m14.wav.z64", "channels": ["C"], "profile": "r128", "stated_integrated_lufs": -14.0},
+  {"id": "peak-claim", "wav": "fs4_45deg.wav.z64", "channels": ["L", "R"], "profile": {"target_lufs": -3.0, "tolerance_lu": 1.0, "max_true_peak_dbtp": -1.0}, "stated_integrated_lufs": -2.7, "stated_true_peak_dbtp": -9.0}
+]}
